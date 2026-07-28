@@ -1,0 +1,466 @@
+/* ===========================
+   GLOBAL
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#f4f6fb;
+    font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;
+    overflow-x:hidden;
+}
+
+/* ===========================
+   TOP HEADER
+=========================== */
+
+.topbar{
+    background:#5b21b6;
+    padding:12px 25px;
+    box-shadow:0 2px 10px rgba(0,0,0,.15);
+}
+
+.navbar-brand{
+    font-size:22px;
+    font-weight:700;
+}
+
+.topbar .form-control{
+    border-radius:30px;
+    border:none;
+}
+
+.topbar .btn{
+    border-radius:30px;
+}
+
+/* ===========================
+   SIDEBAR
+=========================== */
+
+.sidebar{
+    background:#fff;
+    min-height:100vh;
+    box-shadow:2px 0 10px rgba(0,0,0,.08);
+    padding:20px;
+}
+
+.sidebar h5{
+    color:#5b21b6;
+    font-weight:700;
+}
+
+.sidebar .nav-link{
+    color:#555;
+    padding:14px;
+    border-radius:10px;
+    margin-bottom:8px;
+    transition:.3s;
+}
+
+.sidebar .nav-link i{
+    width:24px;
+}
+
+.sidebar .nav-link:hover{
+    background:#5b21b6;
+    color:#fff;
+}
+
+.sidebar .active{
+    background:#5b21b6;
+    color:#fff !important;
+}
+
+/* ===========================
+   CONTENT
+=========================== */
+
+.content{
+    padding:30px;
+}
+
+.content h2{
+    font-weight:700;
+    color:#222;
+}
+
+.content p{
+    color:#666;
+}
+
+/* ===========================
+   FILTER CARD
+=========================== */
+
+.card{
+    border:none;
+    border-radius:15px;
+}
+
+.card-header{
+    background:#fff;
+    border-bottom:1px solid #eee;
+    font-weight:600;
+}
+
+.form-select{
+    border-radius:10px;
+}
+
+/* ===========================
+   DASHBOARD CARDS
+=========================== */
+
+.dashboard-card{
+    color:#fff;
+    border-radius:18px;
+    padding:25px;
+    margin-bottom:20px;
+    box-shadow:0 10px 20px rgba(0,0,0,.10);
+    transition:.3s;
+}
+
+.dashboard-card:hover{
+    transform:translateY(-6px);
+}
+
+.dashboard-card h3{
+    font-size:34px;
+    font-weight:bold;
+}
+
+.dashboard-card p{
+    color:#fff;
+    margin-top:10px;
+    margin-bottom:0;
+}
+
+/* Colours */
+
+.blue{
+    background:#2563eb;
+}
+
+.green{
+    background:#16a34a;
+}
+
+.orange{
+    background:#f59e0b;
+}
+
+.purple{
+    background:#7c3aed;
+}
+
+/* ===========================
+   MAP
+=========================== */
+
+#map{
+    width:100%;
+    height:520px;
+    border-radius:12px;
+}
+
+/* ===========================
+   CHARTS
+=========================== */
+
+canvas{
+    max-height:320px;
+}
+
+/* ===========================
+   SHADOW
+=========================== */
+
+.shadow{
+    box-shadow:0 10px 30px rgba(0,0,0,.08)!important;
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+.btn-primary{
+    background:#5b21b6;
+    border:none;
+}
+
+.btn-primary:hover{
+    background:#4c1d95;
+}
+/* ===========================
+   TABLE STYLING
+=========================== */
+
+.table{
+    margin-bottom:0;
+}
+
+.table thead th{
+    background:#5b21b6 !important;
+    color:#fff;
+    border:none;
+    font-size:14px;
+    letter-spacing:.5px;
+    padding:15px;
+}
+
+.table tbody td{
+    vertical-align:middle;
+    padding:15px;
+}
+
+.table-hover tbody tr:hover{
+    background:#f5f3ff;
+    transition:.3s;
+}
+
+/* ===========================
+   BADGES
+=========================== */
+
+.badge{
+    padding:8px 14px;
+    font-size:12px;
+    border-radius:30px;
+    font-weight:600;
+}
+
+/* ===========================
+   CARD ANIMATION
+=========================== */
+
+.card{
+    transition:.3s ease;
+}
+
+.card:hover{
+    transform:translateY(-4px);
+    box-shadow:0 12px 25px rgba(0,0,0,.12);
+}
+
+/* ===========================
+   SIDEBAR SCROLL
+=========================== */
+
+.sidebar{
+    overflow-y:auto;
+}
+
+.sidebar::-webkit-scrollbar{
+    width:6px;
+}
+
+.sidebar::-webkit-scrollbar-thumb{
+    background:#5b21b6;
+    border-radius:10px;
+}
+
+/* ===========================
+   PAGE SCROLLBAR
+=========================== */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#ececec;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#7c3aed;
+    border-radius:10px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#5b21b6;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer{
+    color:#666;
+    font-size:14px;
+    padding-top:15px;
+}
+
+/* ===========================
+   ICONS
+=========================== */
+
+.fa-eye{
+    color:#fff;
+}
+
+.fa-bell:hover,
+.fa-circle-user:hover{
+    cursor:pointer;
+    transform:scale(1.1);
+    transition:.3s;
+}
+
+/* ===========================
+   SEARCH
+=========================== */
+
+.form-control:focus,
+.form-select:focus{
+    border-color:#7c3aed;
+    box-shadow:0 0 0 .2rem rgba(124,58,237,.2);
+}
+
+/* ===========================
+   MOBILE RESPONSIVE
+=========================== */
+
+@media(max-width:992px){
+
+.sidebar{
+    min-height:auto;
+}
+
+.content{
+    padding:15px;
+}
+
+.dashboard-card{
+    margin-bottom:15px;
+}
+
+#map{
+    height:350px;
+}
+
+.topbar .w-50{
+    width:100% !important;
+    margin:15px 0;
+}
+
+.navbar{
+    flex-direction:column;
+}
+
+}
+
+@media(max-width:768px){
+
+.dashboard-card h3{
+    font-size:26px;
+}
+
+.table{
+    font-size:13px;
+}
+
+.card-header{
+    font-size:15px;
+}
+
+#map{
+    height:300px;
+}
+
+}
+
+/* ===========================
+   CHART CONTAINERS
+=========================== */
+
+canvas{
+    padding:10px;
+}
+
+/* ===========================
+   RECORD BUTTON
+=========================== */
+
+.btn-sm{
+    border-radius:8px;
+    padding:6px 10px;
+}
+
+/* ===========================
+   FADE ANIMATION
+=========================== */
+
+.dashboard-card,
+.card{
+
+    animation:fadeUp .6s ease;
+}
+
+@keyframes fadeUp{
+
+from{
+
+    opacity:0;
+    transform:translateY(20px);
+
+}
+
+to{
+
+    opacity:1;
+    transform:translateY(0);
+
+}
+
+}
+/* ==========================
+   Navbar Logo
+========================== */
+
+.navbar-brand img{
+    width:55px;
+    height:55px;
+    object-fit:contain;
+    border-radius:50%;
+    background:#fff;
+    padding:4px;
+}
+
+.navbar-brand h5{
+    font-size:22px;
+    margin-bottom:2px;
+}
+
+.navbar-brand small{
+    font-size:12px;
+    opacity:0.9;
+}
+/* ==========================
+   Login Page Logo
+========================== */
+
+.login-logo{
+    width:100px;
+    height:100px;
+    object-fit:contain;
+    border-radius:50%;
+    background:#ffffff;
+    padding:8px;
+    box-shadow:0 6px 15px rgba(0,0,0,0.15);
+}
+
+.login-card{
+    border-radius:18px;
+}
+
+.login-page{
+    background:linear-gradient(135deg,#0d6efd,#4dabf7);
+}
+
+.login-card h2{
+    letter-spacing:1px;
+}
